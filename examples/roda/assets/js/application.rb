@@ -26,8 +26,8 @@ class Hex < Snabberb::Component
 
   def translation
     offset = self.class::SIZE
-    x = self.class::SIZE * Math.sqrt(3) / 2 * @x + offset
-    y = self.class::SIZE * 3 / 2 * @y + offset
+    x = (self.class::SIZE * Math.sqrt(3) / 2 * @x) + offset
+    y = (self.class::SIZE * 3 / 2 * @y) + offset
     "translate(#{x}, #{y})"
   end
 
