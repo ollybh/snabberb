@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# backtick_javascript: true
+
 module Snabberb
   class Component
     attr_accessor :node

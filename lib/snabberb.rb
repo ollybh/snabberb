@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# backtick_javascript: true
+
 require 'json'
 require 'opal'
 require 'snabberb/version'
@@ -46,6 +48,7 @@ module Snabberb
                 .split('_').map(&:capitalize).join
 
     script = <<~RUBY
+      # backtick_javascript: true
       #{File.read(file)}
       #{klass}.html(`#{wrap(needs)}`)
     RUBY
